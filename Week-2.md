@@ -5,8 +5,7 @@ Week 2:
 
 This is the picture of screen for second week:
 
-![](/home/t/Pictures/week2.png)
-
+![week2](https://user-images.githubusercontent.com/38027665/71324890-ae94fe00-24b2-11ea-9341-630e1b3184a3.png)
 
 Plans for next week:
 
