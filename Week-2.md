@@ -1,4 +1,6 @@
 Week 2:
+
+
 -normalization of values from different pictures
 
 -reading values ​​from labels and remembering the color of each pixels - that's the way to see all the pictures in same coloring
