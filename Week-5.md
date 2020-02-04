@@ -4,7 +4,7 @@ Week 5
 - also added key function which will display in terminal:
      - iteration number
      - sum of given tribe 
-     - average number of people per pixe
+     - average number of people per pixel
      - number of colored pixels 
 depending of the pressed key
 
